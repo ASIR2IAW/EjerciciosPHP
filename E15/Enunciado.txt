@@ -1,0 +1,7 @@
+Ejercicio 15 Círculos en fila
+Escriba un programa que dibuje entre 1 y 10 círculos negros (al azar) en una fila de tabla.
+
+
+La solucion está dentro de la carpeta solución
+Meter la solución dentro de vuestra carpeta de trabajo del apache y mostrarlo en el navegador para ver la funcionalidad
+del ejercicio y poder copiar el html para que se genere los print automaticamente y luego adaptarlo al enunciado.

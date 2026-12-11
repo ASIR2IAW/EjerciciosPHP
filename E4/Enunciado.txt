@@ -1,0 +1,9 @@
+Ejercicio 4 Dado digital gráfico
+
+Escriba un programa que cada vez que se ejecute muestre un dibujo con una tirada de dado entre 1 y 6, al azar.
+
+
+
+La solucion está dentro de la carpeta solución
+Meter la solución dentro de vuestra carpeta de trabajo del apache y mostrarlo en el navegador para ver la funcionalidad
+del ejercicio y poder copiar el html para que se genere los print automaticamente y luego adaptarlo al enunciado.
